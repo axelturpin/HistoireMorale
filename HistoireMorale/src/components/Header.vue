@@ -8,17 +8,17 @@ export default{
     <header>
         <div>
             <router-link to="/" class="router-link">
-                <img src="/img/train-60.png" alt="train">
+                <img src="../img/train-60.png" alt="train">
                 <p>Accueil</p>
             </router-link>
         </div>
         <div class="titre">
-            <h1>Dilemmes purs</h1>
-            <p>(sans intérêts personnels)</p>
+            <h1>Histoire Morale</h1>
+            <p>Que choisis-tu ?</p>
         </div>
         <div>
             <router-link to="/parametres" class="router-link">
-                <img src="/img/paramètres-60.png" alt="roue">
+                <img src="../img/paramètres-60.png" alt="roue">
                 <p>paramètres</p>
             </router-link>
         </div>
